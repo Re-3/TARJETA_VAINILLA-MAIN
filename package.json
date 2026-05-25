@@ -1,0 +1,23 @@
+{
+  "name": "nombre-de-tu-proyecto",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxtjs/color-mode": "^4.0.0",
+    "@vueuse/core": "^10.9.0",
+    "nuxt": "^4.3.1",
+    "three": "^0.184.0",
+    "vue": "^3.5.28",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/three": "^0.184.0"
+  }
+}
